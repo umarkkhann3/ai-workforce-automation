@@ -1,0 +1,97 @@
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #1a1a2e;
+}
+
+.loading-text,
+.empty-text {
+  color: #888;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+.table-wrapper {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 14px 20px;
+  background: #fafafa;
+  font-size: 13px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #eee;
+}
+
+td {
+  padding: 14px 20px;
+  font-size: 14px;
+  border-bottom: 1px solid #f5f5f5;
+  color: #333;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:hover td {
+  background: #fafcff;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.role-badge.admin {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.role-badge.employee {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.present,
+.status-badge.status-success {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge.violation,
+.status-badge.status-face-mismatch {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+.status-badge.status-location-violation {
+  background: #fff3e0;
+  color: #e65100;
+}

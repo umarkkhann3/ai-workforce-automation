@@ -1,0 +1,86 @@
+.action-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-approve,
+.btn-reject {
+  padding: 5px 14px;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-approve {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.btn-approve:hover {
+  background: #c8e6c9;
+}
+
+.btn-reject {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+.btn-reject:hover {
+  background: #f8bbd0;
+}
+
+.btn-approve:disabled,
+.btn-reject:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.resolved-text {
+  color: #aaa;
+}
+
+.type-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.type-badge.type-paid {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.type-badge.type-unpaid {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.type-badge.type-sick {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+.type-badge.type-casual {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.status-badge.leave-approved {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge.leave-rejected {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+.status-badge.leave-pending {
+  background: #fff8e1;
+  color: #f57f17;
+}
